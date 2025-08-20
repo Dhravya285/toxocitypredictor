@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToxiTrace</title>
+  <script src="https://cdn.jsdelivr.net/npm/react@18.2.0/umd/react.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/babel-standalone@6.26.0/babel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 min-h-screen flex items-center justify-center">
+  <div id="root"></div>
+  <script type="text/babel">
+    function ToxiTraceApp() {
+      const [smiles, setSmiles] = React.useState('');
+      const [name, setName] = React.useState('');
+      const [result, setResult] = React.useState(null);
+      const [error, setError] = React.useState('');
+      const [loading, setLoading] = React.useState(false);
+
+      const handleSubmit = async (e) => {
+        e.preventDefault();
+        if (!smiles && !name) {
+          setError('Please enter a SMILES string or chemical name');
+          return;
+        }
+        setError('');
+        setLoading(true);
+        try {
+          const response = await fetch('http://localhost:5000/predict', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ smiles, name: name || 'UserInput' })
+          });
+          const data = await response.json();
+          if (response.ok) {
+            // Filter for the chemical matching the input name or SMILES
+            const matchingResult = data.predictions.find(
+              (pred) => pred.Name === name || pred.SMILES === smiles
+            );
+            setResult(matchingResult || data.predictions[0]);
+          } else {
+            setError(data.error || 'An error occurred');
+          }
+        } catch (err) {
+          setError('Failed to connect to the server');
+        } finally {
+          setLoading(false);
+        }
+      };
+
+      const generateLatexContent = (result) => {
+        return `
+\\documentclass{article}
+\\usepackage[utf8]{inputenc}
+\\usepackage{geometry}
+\\geometry{a4paper, margin=1in}
+\\usepackage{booktabs}
+\\usepackage[sfdefault]{noto}
+\\usepackage{xcolor}
+\\definecolor{cyan}{RGB}{0, 255, 255}
+\\title{ToxiTrace Prediction Report}
+\\author{}
+\\date{}
+
+\\begin{document}
+\\maketitle
+\\section*{Chemical Toxicity Report}
+\\vspace{0.5cm}
+\\begin{table}[h]
+  \\centering
+  \\begin{tabular}{ll}
+    \\toprule
+    \\textbf{Property} & \\textbf{Value} \\\\
+    \\midrule
+    Name & ${result.Name.replace(/&/g, '\\&')} \\\\
+    Toxicity & ${result.Toxic ? 'Toxic' : 'Non-Toxic'} \\\\
+    Route & ${result.Route} \\\\
+    LD50 & ${result.LD50} mg/kg \\\\
+    Risk Interpretation & ${result.Risk_Interpretation.replace(/&/g, '\\&')} \\\\
+    \\bottomrule
+  \\end{tabular}
+  \\caption{Toxicity Prediction for ${result.Name.replace(/&/g, '\\&')}}
+\\end{table}
+\\end{document}
+        `;
+      };
+
+      const handleDownloadPDF = () => {
+        if (!result) return;
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        doc.setFont('helvetica', 'normal');
+        doc.setFontSize(16);
+        doc.setTextColor(0, 255, 255); // Cyan color
+        doc.text('ToxiTrace Prediction Report', 20, 20);
+        doc.setFontSize(12);
+        doc.setTextColor(0, 0, 0);
+        doc.text(`Name: ${result.Name}`, 20, 40);
+        doc.text(`Toxicity: ${result.Toxic ? 'Toxic' : 'Non-Toxic'}`, 20, 50);
+        doc.text(`Route: ${result.Route}`, 20, 60);
+        doc.text(`LD50: ${result.LD50} mg/kg`, 20, 70);
+        doc.text(`Risk Interpretation: ${result.Risk_Interpretation}`, 20, 80, { maxWidth: 170 });
+        doc.save(`${result.Name || 'chemical'}_toxicity.pdf`);
+
+        // For LaTeX compilation, log the content (can be saved or sent to a server)
+        console.log(generateLatexContent(result));
+      };
+
+      return (
+        <div className="w-full max-w-2xl p-6 bg-gray-800 rounded-lg shadow-lg shadow-cyan-500/50">
+          <h1 className="text-4xl font-bold text-center text-cyan-400 mb-6">ToxiTrace</h1>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div>
+              <label className="block text-sm font-medium text-gray-300">Chemical Name</label>
+              <input
+                type="text"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                className="mt-1 w-full p-2 bg-gray-700 border border-cyan-500 rounded-md text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+                placeholder="Enter chemical name (optional)"
+              />
+            </div>
+            <div>
+              <label className="block text-sm font-medium text-gray-300">SMILES String</label>
+              <input
+                type="text"
+                value={smiles}
+                onChange={(e) => setSmiles(e.target.value)}
+                className="mt-1 w-full p-2 bg-gray-700 border border-cyan-500 rounded-md text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+                placeholder="Enter SMILES string"
+              />
+            </div>
+            <button
+              type="submit"
+              disabled={loading}
+              className="w-full py-2 px-4 bg-cyan-500 hover:bg-cyan-600 text-gray-900 font-semibold rounded-md transition disabled:opacity-50"
+            >
+              {loading ? 'Predicting...' : 'Predict Toxicity'}
+            </button>
+          </form>
+          {error && <p className="mt-4 text-red-400">{error}</p>}
+          {result && (
+            <div className="mt-6 p-4 bg-gray-700 rounded-md border border-cyan-500">
+              <h2 className="text-xl font-semibold text-cyan-400">Prediction Results</h2>
+              <div className="mt-2 space-y-2">
+                <p><span className="text-gray-300">Name:</span> {result.Name}</p>
+                <p><span className="text-gray-300">Toxicity:</span> {result.Toxic ? 'Toxic' : 'Non-Toxic'}</p>
+                <p><span className="text-gray-300">Route:</span> {result.Route}</p>
+                <p><span className="text-gray-300">LD50:</span> {result.LD50} mg/kg</p>
+                <p><span className="text-gray-300">Risk Interpretation:</span> {result.Risk_Interpretation}</p>
+              </div>
+              <button
+                onClick={handleDownloadPDF}
+                className="mt-4 py-2 px-4 bg-cyan-500 hover:bg-cyan-600 text-gray-900 font-semibold rounded-md transition"
+              >
+                Download PDF
+              </button>
+            </div>
+          )}
+        </div>
+      );
+    }
+
+    ReactDOM.render(<ToxiTraceApp />, document.getElementById('root'));
+  </script>
+</body>
+</html>

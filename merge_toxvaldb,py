@@ -1,0 +1,6 @@
+import pandas as pd
+
+# Load and print column names
+xlsx_file = 'data/toxval_all_res_toxval_v96_2_EPA DCAP.xlsx'
+df = pd.read_excel(xlsx_file, engine='openpyxl')
+print("Columns in the dataset:", df.columns.tolist())

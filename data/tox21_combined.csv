@@ -1,0 +1,342 @@
+Name,SMILES,Toxic,LD50,Route,NR-AhR,NR-AR,NR-AR-LBD,NR-Aromatase,NR-ER,NR-ER-LBD,NR-PPAR-gamma,SR-ARE,SR-ATAD5,SR-HSE,SR-MMP,SR-p53
+"Methane, tribromo-",BrC(Br)Br,1,220.2926463053456,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+Bromoethene (9CI),C=CBr,1,213.79620895022325,Oral,,,,,,,,,,,,
+"1,1'-Biphenyl, hexabromo-",Brc1ccc(-c2ccc(Br)c(Br)c2Br)c(Br)c1Br,1,29.174270140011675,Dermal,,,,,,,,,,,,
+"Isothiocyanic acid, p-bromophenyl ester",S=C=Nc1ccc(Br)cc1,1,535.7966575133418,Dermal,,,,,,,,,,,,
+"Benzene, bromo-",Brc1ccccc1,1,58.21032177708713,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2H-1,4-Benzodiazepin-2-one, 7-bromo-1,3-dihydro-5-(2-pyridinyl)-",O=C1CN=C(c2ccccn2)c2cc(Br)ccc2N1,1,162.181009735893,Oral,,,,,,,,,,,,
+"Methane, dibromo-",BrCBr,1,1610.64563517827,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Propanol, 2,3-dibromo-, phosphate (3:1)",O=P(OCC(Br)CBr)(OCC(Br)CBr)OCC(Br)CBr,1,690.239803840242,Inhalation,,0,0,,0,0,,,,,1,
+"2-Butene, 1,4-dibromo-",BrCC=CCBr,0,2851.0182675039096,Dermal,,,,,,,,,,,,
+"Ethane, 1,2-dibromo-",BrCCBr,1,1737.8008287493765,Dermal,0,0,0,0,0,,0,0,0,0,0,0
+"Piperazine, 1,4-bis(3-bromo-1-oxopropyl)-",O=C(CCBr)N1CCN(C(=O)CCBr)CC1,1,1618.080037643066,Dermal,,,,,,,,1,,0,,
+2-Propynyl ether,C#CCOCC#C,1,174.5822152920504,Dermal,,,,,,,,,,,,
+"Ether, bis(3,4-epoxybutyl)",C(CC1CO1)OCCC1CO1,1,147.91083881682073,Oral,,,,,,,,,,,,
+"Benzene, 1,1'-(oxybis(methylene))bis-",c1ccc(COCc2ccccc2)cc1,1,79.25013304804718,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Phosphoric acid, tris(trimethylsilyl) ester",C[Si](C)(C)OP(=O)(O[Si](C)(C)C)O[Si](C)(C)C,1,91.41132414702504,Inhalation,,,,,,,,,,,,
+"Butanenitrile, 4-(dichloromethylsilyl)-",C[Si](Cl)(Cl)CCCC#N,1,64.41692655151772,Oral,,,,,,,,,,,,
+"Succinimide, 2-methylene-N-(m-nitrophenyl)-",C=C1CC(=O)N(c2cccc([N+](=O)[O-])c2)C1=O,1,92.89663867799364,Inhalation,,,,,,,,,,,,
+2-Propenenitrile,C=CC#N,1,680.7693586937418,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propenamide, N,N'-methylenebis-",C=CC(=O)NCNC(=O)C=C,1,395.3666200681279,Inhalation,0,0,0,,,0,,1,0,0,0,0
+"Acrylic acid, 2-norbornyl ester",C=CC(=O)OC1CC2CCC1C2,1,29.376496519615323,Inhalation,,,,,,,,,,,,
+"Acrylic acid, ester with hydracrylonitrile",C=CC(=O)OCCC#N,1,695.0243175887969,Oral,0,0,0,,0,0,1,1,0,,0,0
+"2-Propenoic acid, 1,2-ethanediyl ester",C=CC(=O)OCCOC(=O)C=C,1,567.5446054085471,Oral,0,0,,0,1,1,1,1,1,,0,
+"2-Propenoic acid, 2-phenoxyethyl ester",C=CC(=O)OCCOc1ccccc1,1,37.0680721782576,Inhalation,0,0,,0,,0,0,,0,1,,1
+"2-Propenoic acid, oxydi-2,1-ethanediyl ester",C=CC(=O)OCCOCCOC(=O)C=C,1,535.7966575133418,Inhalation,0,0,1,,1,0,1,1,1,,0,0
+"1,3-Butadiene",C=CC=C,1,9.862794856312105,Oral,,,,,,,,,,,,
+"Hexa-1,3,5-triene, mixed isomers",C=CC=CC=C,1,381.9442708400464,Oral,,,,,,,,,,,,
+Acrylaldehyde,C=CC=O,1,1218.989598924867,Oral,0,0,0,0,0,0,0,1,0,0,0,0
+"Pyridine, 2-ethenyl-",C=Cc1ccccn1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Pyridine, 4-ethenyl-",C=Cc1ccncc1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Bicyclo(2.2.1)hept-2-ene, 5-ethenyl-",C=CC1CC2C=CC1C2,1,27.542287033381665,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"7-Oxabicyclo(4.1.0)heptane, 3-ethenyl-",C=CC1CCC2OC2C1,1,62.08690342300634,Inhalation,,,,,,,,,,,,
+"2,4,8,10-Tetraoxaspiro(5,5)undecane, 3,9-diethenyl- (9CI)",C=CC1OCC2(CO1)COC(C=C)OC2,1,52.239618899912,Dermal,,,,,,,,,,,,
+"Benzene, 4-allyl-1,2-(methylenedioxy)-",C=CCc1ccc2c(c1)OCO2,1,83.17637711026708,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Ether, 2,6-diallylphenyl 2,3-epoxypropyl",C=CCc1cccc(CC=C)c1OCC1CO1,1,51.28613839913648,Inhalation,,,,,,,,,,,,
+4-Pentenal,C=CCCC=O,1,135.51894123510365,Dermal,,,,,,,,,,,,
+"Isothiocyanic acid, allyl ester",C=CCN=C=S,1,885.1156098308356,Inhalation,0,0,0,0,0,0,0,,0,,0,0
+"2-Propen-1-amine, N-2-propenyl-",C=CCNCC=C,1,168.26740610704672,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Butenedioic acid (Z)-, di-2-propenyl ester (9CI)",C=CCOC(=O)C=CC(=O)OCC=C,1,654.6361740672754,Dermal,,,,,,,,,,,,
+"1,2-Benzenedicarboxylic acid, di-2-propenyl ester",C=CCOC(=O)c1ccccc1C(=O)OCC=C,1,319.88951096913974,Oral,0,0,0,1,0,0,0,0,0,0,,0
+"Benzeneacetic acid, 2-propenyl ester",C=CCOC(=O)Cc1ccccc1,1,271.01916318908445,Dermal,,,,,,,,,,,,
+"Cyclohexanepropanoic acid, 2-propenyl ester",C=CCOC(=O)CCC1CCCCC1,1,335.7376142429545,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Propene, 3,3',3'',3'''-(1,2-ethanediylidenetetrakis(oxy))tetrakis- (9CI)",C=CCOC(OCC=C)C(OCC=C)OCC=C,1,180.3017740859568,Dermal,,,,,,,,,,,,
+"1-Propene, 3-(ethenyloxy)- (9CI)",C=CCOC=C,1,153.10874616820303,Dermal,,,,,,,,,,,,
+"Benzamide, o-allyloxy-N-cyclohexyl-",C=CCOc1ccccc1C(=O)NC1CCCCC1,1,216.271852372702,Oral,,,,,,,,,,,,
+"Bicyclo(2.2.1)heptan-2,5-diol, diallyl ether",C=CCOC1CC2CC1CC2OCC=C,1,55.84701947368309,Oral,,,,,,,,,,,,
+"1-Propene, 3,3'-oxybis-",C=CCOCC=C,1,306.90219883911584,Dermal,,,,,,,,,,,,
+"Aziridine, 1-ethenyl- (9CI)",C=CN1CC1,1,785.2356346100718,Inhalation,,,,,,,,,,,,
+1-Ethenyl-2-pyrrolidinone (9CI),C=CN1CCCC1=O,1,75.68328950209744,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Benzoic acid, ethenyl ester (9CI)",C=COC(=O)c1ccccc1,1,45.60369159512962,Inhalation,,,,,,,,,,,,
+"Ethene, 1,1'-(oxybis(2,1-ethanediyloxy))bis-",C=COCCOCCOC=C,1,42.36429660495409,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Ethene, 1,1'-sulfonylbis-",C=CS(=O)(=O)C=C,0,3689.775985701505,Inhalation,,,,,,,,,,,,
+Formaldehyde,C=O,1,37.497300224548354,Oral,0,0,0,0,0,0,0,0,0,0,,0
+"1H-Imidazole, 1-((1,1'-biphenyl)-4-ylphenylmethyl)-, (+-)-",c1ccc(-c2ccc(C(c3ccccc3)n3ccnc3)cc2)cc1,1,212.32444620002192,Inhalation,,,,,,,,,,1,,
+"Diazene, diphenyl-",c1ccc(N=Nc2ccccc2)cc1,1,182.38957023196383,Oral,,0,0,0,0,0,0,0,0,0,0,0
+"Phosphine, triphenyl-",c1ccc(P(c2ccccc2)c2ccccc2)cc1,1,374.97300224548337,Inhalation,0,0,0,0,0,0,0,,0,1,,0
+"2,2'-Bipyridine",c1ccc(-c2ccccn2)nc1,1,1563.1476426409538,Dermal,,0,0,0,0,0,0,,0,,0,0
+Pyridine,c1ccncc1,1,88.71560120379608,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+Fluoranthene,c1ccc2c(c1)-c1cccc3cccc-2c13,1,101.15794542598982,Oral,,0,0,0,1,0,0,0,0,0,,0
+Quinoline,c1ccc2ncccc2c1,1,389.9419866765436,Dermal,0,0,0,0,0,0,0,0,0,,0,0
+"Naphthalene, pure",c1ccc2ccccc2c1,1,261.8183008218986,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1,3,5-Cycloheptatriene",C1=CC=CCC=C1,1,1618.080037643066,Inhalation,,,,,,,,,,,,
+"Indan, 1,2:5,6-diepoxyhexahydro-",C1C2CC3OC3C2CC2OC12,1,71.12135136533291,Oral,,,,,,,,,,,,
+"Bicyclo(2.2.1)hept-5-ene, 2-(4-cyclohexenyl)-",C1=CCC(C2CC3C=CC2C3)CC1,1,40.64433291652128,Inhalation,,,,,,,,,,,,
+"4,7-Methanobenzotrithiole, hexahydro-",C1CC2CC1C1SSSC21,1,633.869711256927,Inhalation,,,,,,,,,,,,
+"7-Oxabicyclo(4.1.0)heptane, 3-(epoxyethyl)-",C1CC2OC2CC1C1CO1,1,65.76578373554206,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"1,4-Benzenediamine, N-cyclohexyl-N'-phenyl-",c1ccc(Nc2ccc(NC3CCCCC3)cc2)cc1,1,133.04544179780913,Inhalation,,,,,,,,,,,,
+"Naphthalene, 1,2,3,4-tetrahydro-",c1ccc2c(c1)CCCC2,1,46.23810213992604,Inhalation,0,0,,0,,,0,0,0,0,0,0
+"Naphthalene, decahydro-",C1CCC2CCCCC2C1,1,33.18944575526103,Inhalation,0,0,0,0,0,0,0,,0,0,0,0
+7-Oxabicyclo(4.1.0)heptane,C1CCC2OC2C1,1,89.94975815300351,Inhalation,0,0,0,0,,0,0,,0,0,0,0
+Cyclohexane,C1CCCCC1,1,6.622165037017619,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"5H-Tetrazolo(1,5-a)azepine, 6,7,8,9-tetrahydro-",C1CCc2nnnn2CC1,1,986.279485631211,Dermal,0,0,0,0,0,0,0,,0,,0,0
+"Piperazine, 1-phenyl-",c1ccc(N2CCNCC2)cc1,1,772.6805850957021,Inhalation,,,,,,,,0,,0,,
+N-Oxydiethylene-2-benzothiazylsulfenamide,c1ccc2sc(SN3CCOCC3)nc2c1,1,127.35030810166616,Inhalation,,,,,,,,0,,0,,
+"Pyridine, 3-(3,4-dihydro-2H-pyrrol-5-yl)- (9CI)",c1cncc(C2=NCCC2)c1,1,77.98301105232585,Inhalation,,,,,,,,,,,,
+Ethyleneimine,C1CN1,0,2870.780582024692,Inhalation,,,,,,,,,,,,
+"1,3,5-Triazine, 2,4,6-tris(1-aziridinyl)-",C1CN1c1nc(N2CC2)nc(N2CC2)n1,0,204173.79446695276,Inhalation,,,,,,,,,,,,
+"10H-Phenothiazine, 10-(1-azabicyclo(2.2.2)oct-3-ylmethyl)- (9CI)",c1ccc2c(c1)Sc1ccccc1N2CC1CN2CCC1CC2,1,1315.224832192239,Inhalation,0,0,0,1,0,0,,,0,,,0
+Piperazine,C1CNCCN1,1,45.28975799036207,Dermal,0,0,0,1,,0,0,0,0,0,0,0
+"1H-1,4-Diazepine, hexahydro-",C1CNCCNC1,1,35.39973410834348,Dermal,,,,,,,,,,,,
+Ethylene oxide,C1CO1,1,612.3503917247733,Inhalation,,,,,,,,,,,,
+"p-Dioxane, 2,3-bis(2,3-epoxypropoxy)-",C1COC(OCC2CO2)C(OCC2CO2)O1,1,217.27011788637452,Dermal,,,,,,,,,,,,
+Morpholine,C1COCCN1,1,82.98507675144225,Oral,0,0,0,0,,,0,0,0,0,0,0
+"1,4,7,10-Tetraoxacyclododecane",C1COCCOCCOCCO1,1,62.23002851691595,Inhalation,,,,,,,,,,,,
+"1,4,7,10,13-Pentaoxacyclopentadecane",C1COCCOCCOCCOCCO1,1,156.3147642640954,Oral,,,,,,,,,,,,
+"1,4,7,10,13,16-Hexanoxacyclooctadecane",C1COCCOCCOCCOCCOCCO1,1,190.10782799233,Oral,,,,,,,,,,,,
+"1,3-Dioxolane",C1COCO1,1,24.717241450161303,Inhalation,0,0,0,0,0,0,0,0,0,0,,0
+Ethylene sulfide,C1CS1,1,338.0648362059815,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1,4-Oxathiane",C1CSCCO1,1,36.81289736425313,Oral,,,,,,,,,,,,
+"7-Oxabicyclo(4.1.0)hepta-2,4,6-triene, 3-oxiranyl-",c1cc2c(cc1C1CO1)O2,1,47.424198526024455,Inhalation,,,,,,,,,,,,
+"m-Xylene-alpha,alpha'-dioxirane",c1cc(CC2CO2)cc(CC2CO2)c1,1,45.3941616650203,Oral,,,,,,,,,,,,
+"Oxirane, 2,2'-(1,3-phenylenebis(oxymethylene))bis-",c1cc(OCC2CO2)cc(OCC2CO2)c1,1,86.49679187756934,Oral,0,0,0,,,0,,1,0,,0,1
+"Benzene, 1,2-methylenedioxy-",c1ccc2c(c1)OCO2,1,210.3778439766475,Oral,,,,,,,,,,,,
+"Methane, bromo-",CBr,1,443.6086439314323,Oral,,,,,,,,,,,,
+Acetonitrile,CC#N,1,15.031419660900225,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propenenitrile, 2-methyl-",C=C(C)C#N,1,558.4701947368306,Oral,0,,,,0,0,0,0,0,0,0,0
+"2-Propenamide, N-(3,4-dichlorophenyl)-2-methyl- (9CI)",C=C(C)C(=O)Nc1ccc(Cl)c(Cl)c1,1,127.93813041575252,Oral,1,0,0,,,0,,1,0,0,,1
+"2,8,9-Trioxa-5-aza-1-silabicyclo(3.3.3)undecane, 1-(hydroxymethyl)-, methacrylate",C=C(C)C(=O)OC[Si]12OCCN(CCO1)CCO2,1,34.35579478998746,Oral,,,,,,,,,,,,
+"2-Propenoic acid, 2-methyl-, 2-propenyl ester",C=CCOC(=O)C(=C)C,1,293.0893245250321,Dermal,0,,0,0,0,0,0,0,0,0,0,0
+"2-Propenoic acid, 2-methyl-, oxiranylmethyl ester",C=C(C)C(=O)OCC1CO1,1,238.2319469358689,Oral,0,0,0,0,0,0,0,0,0,,0,0
+"2-Propenoic acid, 2-methyl-, 2-chloroethyl ester",C=C(C)C(=O)OCCCl,1,743.0191378967021,Oral,,,,,,,,,,,,
+"3-Buten-2-one, 3-methyl-",C=C(C)C(C)=O,1,467.7351412871981,Dermal,,,,,,,,,,,,
+"2-Propene-1,1-diol, 2-methyl-, diacetate",C=C(C)C(OC(C)=O)OC(C)=O,1,391.7418771077831,Dermal,,,,,,,,,,,,
+"Benzene, (1-methylethenyl)-",C=C(C)c1ccccc1,1,24.099054286865943,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Cyclohexen-1-ol, 2-methyl-5-(1-methylethenyl)-",C=C(C)C1CC=C(C)C(O)C1,1,50.69907082747044,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Cyclohexene, 1-methyl-4-(1-methylethenyl)-, (theta)-",C=C(C)C1CC=C(C)CC1,1,30.97419299216581,Dermal,0,,0,,,0,0,0,0,0,0,0
+"3-Butenenitrile, 3-methyl-",C=C(C)CC#N,1,150.31419660900224,Dermal,,,,,,,,,,,,
+"1-Propen-2-ol, acetate",C=C(C)OC(C)=O,1,33.34264127632349,Oral,0,0,0,,0,,0,0,0,0,0,0
+"2-Butenedioic acid, 2-methyl-, (Z)- (9CI)",CC(=CC(=O)O)C(=O)O,1,98.62794856312104,Dermal,,,,,,,,,,,,
+"2,3-Butanedione",CC(=O)C(C)=O,1,54.450265284242114,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Methyl vinyl ketone,C=CC(C)=O,0,2338.837238659356,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Propanal, 2-oxo-",CC(=O)C=O,1,61.80164001384158,Dermal,,,,,,,,,,,,
+"9H-Pyrrolo(1',2':2,3)isoindolo(4,5,6-cd)indol-9-one, 10-acetyl-2,6,6a,7,11a,11b-hexahydro-11-hydroxy-7,7-dimethyl-, (6aalpha,11abeta,11balpha)- (8CI)(9CI)",CC(=O)C1=C(O)C2C3c4c[nH]c5cccc(c45)CC3C(C)(C)N2C1=O,0,9354.05674147552,Inhalation,,,,,,,,,,,,
+"Ethanone, 1-(1-naphthalenyl)-",CC(=O)c1cccc2ccccc12,1,109.14403364487572,Oral,,,,,,,,,,,,
+"Ethanone, 1-(4-methylphenyl)-",CC(=O)c1ccc(C)cc1,1,95.94006315159332,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Acetamide, N-(2-(4-acetylphenyl)-2-hydroxy-1-(hydroxymethyl)ethyl)-2,2-dichloro-, (R-(R*,R*))-",CC(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,1,291.7427014001166,Oral,,,,,,,,,,,,
+"Ethanone, 1-(3-nitrophenyl)-",CC(=O)c1cccc([N+](=O)[O-])c1,1,50.81594425605605,Inhalation,,0,0,0,0,0,0,0,0,0,0,0
+"Ethanone, 1-(3-aminophenyl)-",CC(=O)c1cccc(N)c1,1,72.27698036021702,Oral,,,,,,,,,,,,
+"Ethanone, 1-phenyl-",CC(=O)c1ccccc1,1,147.57065332758947,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"Ethanone, 1-(2-chlorophenyl)-",CC(=O)c1ccccc1Cl,1,84.91804750363139,Dermal,,,,,,,,,,,,
+"Spiro(benzofuran-2(3H),1'-cyclopropan)-3-one, 5-acetyl-",CC(=O)c1ccc2c(c1)C(=O)C1(CC1)O2,1,37.15352290971726,Inhalation,,,,,,,,,,,,
+"Ethanone, 1-(3,3-dimethyloxiranyl)- (9CI)",CC(=O)C1OC1(C)C,1,70.95777679633888,Oral,,,,,,,,,,,,
+"2-Propenamide, N-(1,1-dimethyl-3-oxobutyl)-",C=CC(=O)NC(C)(C)CC(C)=O,1,84.52788451602899,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Pentanone, 4-hydroxy-4-methyl-",CC(=O)CC(C)(C)O,1,29.04022654464451,Inhalation,0,,0,0,0,0,0,0,0,0,0,0
+"2H-1-Benzopyran-2-one, 4-hydroxy-3-(1-(4-nitrophenyl)-3-oxobutyl)-",CC(=O)CC(c1ccc([N+](=O)[O-])cc1)c1c(O)c2ccccc2oc1=O,1,688.6522963442762,Dermal,,,,,,,,0,,0,,
+"2H-1-Benzopyran-2-one, 3-(1-(4-chlorophenyl)-3-oxobutyl)-4-hydroxy- (9CI)",CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O,1,1832.314422371211,Dermal,,,,,,,,,,,,
+"Pentanoic acid, 4-oxo-",CC(=O)CCC(=O)O,1,62.8058358813318,Oral,0,,,,,,0,0,0,0,0,0
+"2-Butanone, 4-(4-hydroxyphenyl)-",CC(=O)CCc1ccc(O)cc1,1,124.45146117713855,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Butanone, 4-phenyl-",CC(=O)CCc1ccccc1,1,46.34469197362879,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propanone, 1-chloro-",CC(=O)CCl,1,924.698173938223,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propanone, 1-(p-chlorophenyl-tert-butyl)amino-",CC(=O)CNC(C)(C)Cc1ccc(Cl)cc1,1,959.4006315159336,Inhalation,,,,,,,,,,,,
+"2-Propanone, 1-hydroxy-",CC(=O)CO,1,33.65115693754907,Dermal,,,,,,,,,,,,
+"Piperazine, 1-acetyl-4-(4-((2-(2,4-dichlorophenyl)-2-(1H-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)-, cis-",CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1,0,3198.895109691397,Oral,,,,,,,,,,,,
+"Morpholine, 4-acetyl-",CC(=O)N1CCOCC1,1,21.086281499332895,Oral,,,,,,,,,,,,
+"Benzamide, N-acetyl-2-hydroxy- (9CI)",CC(=O)NC(=O)c1ccccc1O,1,89.53647655495938,Inhalation,,,,,,,,0,,0,,
+"Toluene-2,4-diamine, N(sup 4)-acetyl-N(sup 2)-trifluoromethylsulfonyl-",CC(=O)Nc1ccc(C)c(NS(=O)(=O)C(F)(F)F)c1,1,114.81536214968828,Dermal,,,,,,,,,,,,
+"Acetamide, N-(4-(chloroacetyl)phenyl)-",CC(=O)Nc1ccc(C(=O)CCl)cc1,1,98.4011105761134,Dermal,1,0,1,,1,0,,,1,1,,1
+"Acetamide, N-(4'-amino(1,1'-biphenyl)-4-yl)- (9CI)",CC(=O)Nc1ccc(-c2ccc(N)cc2)cc1,1,138.67558288718882,Inhalation,,,,,,,,,,,,
+"Acetamide, N-(4-hydroxyphenyl)-",CC(=O)Nc1ccc(O)cc1,1,62.95061828571978,Dermal,,,,,,,,0,,0,,
+"Acetamide, N-phenyl-",CC(=O)Nc1ccccc1,1,169.04409316432648,Dermal,,,,,,,,0,,0,,
+"Acetamide, N-4-pyridinyl- (9CI)",CC(=O)Nc1ccncc1,1,305.49211132155125,Oral,,,,,,,,,,,,
+"2-Pyridinecarboxylic acid, 2-acetylhydrazide (9CI)",CC(=O)NNC(=O)c1ccccn1,1,266.0725059798809,Dermal,,,,,,,,,,,,
+"7-Octen-2-ol, 2-methyl-6-methylene-, acetate",C=CC(=C)CCCC(C)(C)OC(C)=O,1,31.18889584093937,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Benzyl alcohol, alpha-(trichloromethyl)-, acetate (9CI)",CC(=O)OC(c1ccccc1)C(Cl)(Cl)Cl,1,39.35500754557774,Inhalation,0,0,0,0,,0,0,0,0,0,1,0
+"2-Propene-1,1-diol, 2-chloro-, diacetate (8CI)(9CI)",C=C(Cl)C(OC(C)=O)OC(C)=O,1,601.1737374832779,Inhalation,,,,,,,,,,,,
+"1,1-Propanediol, 2,3-dichloro-, diacetate",CC(=O)OC(OC(C)=O)C(Cl)CCl,1,716.143410212902,Oral,,,,,,,,,,,,
+"2-Propene-1,1-diol, diacetate",C=CC(OC(C)=O)OC(C)=O,0,4518.559443749222,Dermal,,,,,,,,,,,,
+Acetic acid ethenyl ester,C=COC(C)=O,1,29.512092266663856,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"Phenol, 6-(1,1-dimethylethyl)-3-methyl-2,4-dinitro-, acetate (ester) (9CI)",CC(=O)Oc1c(C(C)(C)C)cc([N+](=O)[O-])c(C)c1[N+](=O)[O-],0,7046.930689671467,Dermal,,,,,,,,,,,,
+"Salicylamide, acetate (ester) (8CI)",CC(=O)Oc1ccccc1C(N)=O,1,99.5405417351527,Oral,,,,,,,,,,,,
+"2H-Indol-2-one, 1,3-dihydro-1-acetyl-3,3-bis(4-(acetyloxy)phenyl)-",CC(=O)Oc1ccc(C2(c3ccc(OC(C)=O)cc3)C(=O)N(C(C)=O)c3ccccc32)cc1,1,887.1560120379609,Oral,,,,,,,,,,,,
+"2H-1,4-Benzoxazin-3-(4H)-one, 2,2-bis(p-hydroxyphenyl)-, diacetate",CC(=O)Oc1ccc(C2(c3ccc(OC(C)=O)cc3)Oc3ccccc3NC2=O)cc1,1,52.11947111050805,Inhalation,0,0,0,0,,,0,0,0,0,,1
+"Benzoic acid, 3,5-diiodo-4-(4-hydroxy-3-iodophenoxy)-, acetate",CC(=O)Oc1ccc(Oc2c(I)cc(C(=O)O)cc2I)cc1I,1,141.2537544622754,Oral,,,,,,,,,,,,
+"Acetic acid, phenyl ester",CC(=O)Oc1ccccc1,1,83.56030182312479,Dermal,,,,,,,,,,,,
+"Trichothec-9-en-8-one, 4-(acetyloxy)-12,13-epoxy-3,7,15-trihydroxy-, (3-alpha,4-beta,7-beta)-",CC(=O)OC1C(O)C2OC3C=C(C)C(=O)C(O)C3(CO)C1(C)C21CO1,0,88511.56098308356,Dermal,,,,,,,,,,,,
+"Acetic acid, cyclohexyl ester",CC(=O)OC1CCCCC1,1,21.134890398366466,Oral,,,,,,,,,,,,
+"1,2,3-Propanetriol, triacetate",CC(=O)OCC(COC(C)=O)OC(C)=O,1,72.77798045368242,Dermal,,,,,,,,0,,0,,
+"2-Buten-1-ol, 3-methyl-, acetate",CC(=O)OCC=C(C)C,1,42.756288615158624,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"5-Thia-1-azabicyclo(4.2.0)oct-2-ene-2-carboxylic acid, 3-((acetyloxy)methyl)-8-oxo-7-(((4-pyridinylthio)acetyl)amino)-, (6R-trans)-",CC(=O)OCC1=C(C(=O)O)N2C(=O)C(NC(=O)CSc3ccncc3)C2SC1,1,25.88212915153092,Oral,,,,,,,,,,,,
+"Acetic acid, (3,4-methylenedioxy)benzyl ester",CC(=O)OCc1ccc2c(c1)OCO2,1,92.46981739382224,Oral,,0,0,0,0,0,0,0,0,0,0,0
+"Acetic acid, phenylmethyl ester",CC(=O)OCc1ccccc1,1,60.25595860743578,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Acetic acid, 2-phenylethyl ester",CC(=O)OCCc1ccccc1,1,44.77133041763626,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Bicyclo(3.1.1)hept-2-ene-2-ethanol, 6,6-dimethyl-, acetate",CC(=O)OCCC1=CCC2CC1C2(C)C,1,69.5024317588797,Dermal,,,,,,,,,,,,
+"Acetic acid, cyclohexylethyl ester",CC(=O)OCCC1CCCCC1,1,53.21082592667942,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Ethylene glycol, monoacetate",CC(=O)OCCO,1,12.618275345906708,Inhalation,,,,,,,,,,,,
+"Ethanol, 2,2'-(1,2-ethanediylbis(oxy))bis-, diacetate",CC(=O)OCCOCCOCCOC(C)=O,1,10.375284158180126,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+Ethaneperoxoic acid,CC(=O)OO,1,49.43106869868354,Oral,,,,,,,,,,,,
+"Ethanethioamide, N-phenyl-",CC(=S)Nc1ccccc1,1,57.41164622073274,Inhalation,,,,,,,,,,,,
+"Propane, 1,2-dibromo-",CC(Br)CBr,1,188.7991349096293,Oral,,,,,,,,,,,,
+"Benzene, 1,1'-(2-nitropropylidene)bis(4-chloro-",CC(C(c1ccc(Cl)cc1)c1ccc(Cl)cc1)[N+](=O)[O-],1,413.9996748197304,Oral,,,,,,,,,,,,
+"Benzeneacetic acid, 3-benzoyl-alpha-methyl-",CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1,0,4073.802778041126,Inhalation,,,,,,,,0,,0,,
+"Benzeneacetic acid, 3-chloro-4-(2,5-dihydro-1H-pyrrol-1-yl)-alpha-methyl-",CC(C(=O)O)c1ccc(N2CC=CC2)c(Cl)c1,1,717.7942912713622,Inhalation,,,,,,,,,,,,
+"Benzeneacetic acid, 4-imidazo(1,2-a)pyridin-2-yl-alpha-methyl-",CC(C(=O)O)c1ccc(-c2cn3ccccc3n2)cc1,1,912.0108393559096,Inhalation,,,,,,,,,,,,
+"Benzeneacetic acid, 4-(1,3-dihydro-1-oxo-2H-isoindol-2-yl)-alpha-methyl-",CC(C(=O)O)c1ccc(N2Cc3ccccc3C2=O)cc1,0,3349.654391578276,Dermal,,0,,1,1,,0,,1,,0,0
+"2-Thiopheneacetic acid, 5-benzoyl-alpha-methyl-",CC(C(=O)O)c1ccc(C(=O)c2ccccc2)s1,1,1438.798578255845,Inhalation,,,,,,,,,,0,,
+"1-Propanone, 2-methyl-1,2-di-3-pyridinyl-",CC(C)(C(=O)c1cccnc1)c1cccnc1,1,434.51022417157145,Dermal,,,,,,,,0,,0,,
+"Propanoic acid, 2,2-dimethyl-",CC(C)(C)C(=O)O,1,113.50108156723157,Oral,0,0,0,0,0,0,0,0,0,0,,0
+"Ethanol, 2-(4-chlorophenoxy)-1-tert-butyl-2-(1H-1,2,4-triazole-1-yl)-",CC(C)(C)C(O)C(Oc1ccc(Cl)cc1)n1cncn1,1,429.53642676488727,Dermal,1,0,0,1,0,0,0,0,0,0,0,0
+"Phenol, 2,6-bis(1,1-dimethylethyl)-4-nitro- (9CI)",CC(C)(C)c1cc([N+](=O)[O-])cc(C(C)(C)C)c1O,1,1004.6157902783948,Inhalation,0,0,,,,,0,,,,1,
+"Phenol, 2-(1,1-dimethylethyl)-4,6-dinitro- (9CI)",CC(C)(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,0,3872.576449216173,Oral,0,0,,,,0,,1,0,0,1,1
+"Benzoic acid, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(C(=O)O)cc1,1,254.6830252585042,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Piperidinebutanol, alpha-(4-(1,1-dimethylethyl)phenyl)-4-(hydroxydiphenylmethyl)-",CC(C)(C)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,1,94.40608762859236,Oral,0,0,0,,0,,,,0,,,
+"Phenol, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(O)cc1,1,50.93308710571955,Dermal,,,,,,,,0,,0,,
+"2-Furoic acid, 5-tert-butyl-, 2,2,2-trichloroethyl ester",CC(C)(C)c1ccc(C(=O)OCC(Cl)(Cl)Cl)o1,1,74.81695005111546,Inhalation,,,,,,,,,,,,
+"Sulfurous acid, 2-(4-(1,1-dimethylethyl)phenoxy)cyclohexyl 2-propynyl ester",C#CCOS(=O)OC1CCCCC1Oc1ccc(C(C)(C)C)cc1,1,236.59196974857588,Oral,,0,,,,,,1,0,0,,
+"Benzoic acid, 4-(3-(4-(1,1-dimethylethyl)phenoxy)-2-hydroxypropoxy)-",CC(C)(C)c1ccc(OCC(O)COc2ccc(C(=O)O)cc2)cc1,1,143.5489433353656,Oral,,,,,,,,,,,,
+"Benzenesulfonamide, N-(5-tert-butyl-1,3,4-thiadiazol-2-yl)-",CC(C)(C)c1nnc(NS(=O)(=O)c2ccccc2)s1,1,594.2921586155727,Oral,0,0,0,0,0,0,0,1,0,0,1,0
+Diisobutylene oxide,CC(C)(C)CC1(C)CO1,1,26.06153549998895,Dermal,,,,,,,,,,,,
+"2-Propanamine, 2-methyl-",CC(C)(C)N,1,937.5620069258802,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1,3-Benzenedimethanol, alpha(sup 1)-(((1,1-dimethylethyl)amino)methyl)-4-hydroxy-",CC(C)(C)NCC(O)c1ccc(O)c(CO)c1,1,362.2429984166988,Inhalation,,,,,,,,0,,0,,
+"2-Propanol, 1-(2-cyclopentylphenoxy)-3-((1,1-dimethylethyl)amino)-, (S)-",CC(C)(C)NCC(O)COc1ccccc1C1CCCC1,1,230.14418174085088,Dermal,,,,,,,,,,,,
+"Benzenecarboperoxoic acid, 1,1-dimethylethyl ester",CC(C)(C)OOC(=O)c1ccccc1,1,191.8668740670289,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propanethiol, 2-methyl-",CC(C)(C)S,1,19.054607179632477,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Oxirane, 2,2'-((1-methylethylidene)bis(4,1-phenyleneoxymethylene))bis-",CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1,1,30.97419299216581,Oral,0,0,0,1,0,0,,0,,,,0
+"2-Propenoic acid, 2,2-dimethyl-1,3-propanediyl ester",C=CC(=O)OCC(C)(C)COC(=O)C=C,1,31.55004623374628,Oral,,,,,,,,,,,,
+"1,3-Propanediol, 2,2-dimethyl-, dicarbamate",CC(C)(COC(N)=O)COC(N)=O,1,75.85775750291836,Dermal,,,,,,,,,,,,
+"Cyclohexanemethanamine, 4-amino-alpha,alpha,4-trimethyl-",CC1(N)CCC(C(C)(C)N)CC1,1,242.10290467361776,Inhalation,0,0,0,0,1,0,0,0,0,0,0,0
+"Benzeneethanamine, 4-chloro-alpha,alpha-dimethyl-",CC(C)(N)Cc1ccc(Cl)cc1,1,734.5138681571151,Dermal,,,,,,,,,,,,
+"3-Butyn-2-ol, 2-methyl-",C#CC(C)(C)O,1,43.151907682776525,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"4-Penten-2-yn-1-ol, 1,1-dimethyl- (7CI)",C=CC#CC(C)(C)O,1,183.65383433483456,Inhalation,,,,,,,,,,,,
+"Benzenemethanol, alpha,alpha-dimethyl-",CC(C)(O)c1ccccc1,1,104.71285480508996,Oral,0,0,,,0,0,0,0,0,0,,0
+"Methane, tribromo-",BrC(Br)Br,1,220.2926463053456,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+Bromoethene (9CI),C=CBr,1,213.79620895022325,Oral,,,,,,,,,,,,
+"1,1'-Biphenyl, hexabromo-",Brc1ccc(-c2ccc(Br)c(Br)c2Br)c(Br)c1Br,1,29.174270140011675,Dermal,,,,,,,,,,,,
+"Isothiocyanic acid, p-bromophenyl ester",S=C=Nc1ccc(Br)cc1,1,535.7966575133418,Dermal,,,,,,,,,,,,
+"Benzene, bromo-",Brc1ccccc1,1,58.21032177708713,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2H-1,4-Benzodiazepin-2-one, 7-bromo-1,3-dihydro-5-(2-pyridinyl)-",O=C1CN=C(c2ccccn2)c2cc(Br)ccc2N1,1,162.181009735893,Oral,,,,,,,,,,,,
+"Methane, dibromo-",BrCBr,1,1610.64563517827,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Propanol, 2,3-dibromo-, phosphate (3:1)",O=P(OCC(Br)CBr)(OCC(Br)CBr)OCC(Br)CBr,1,690.239803840242,Inhalation,,0,0,,0,0,,,,,1,
+"2-Butene, 1,4-dibromo-",BrCC=CCBr,0,2851.0182675039096,Dermal,,,,,,,,,,,,
+"Ethane, 1,2-dibromo-",BrCCBr,1,1737.8008287493765,Dermal,0,0,0,0,0,,0,0,0,0,0,0
+"Piperazine, 1,4-bis(3-bromo-1-oxopropyl)-",O=C(CCBr)N1CCN(C(=O)CCBr)CC1,1,1618.080037643066,Dermal,,,,,,,,1,,0,,
+2-Propynyl ether,C#CCOCC#C,1,174.5822152920504,Dermal,,,,,,,,,,,,
+"Ether, bis(3,4-epoxybutyl)",C(CC1CO1)OCCC1CO1,1,147.91083881682073,Oral,,,,,,,,,,,,
+"Benzene, 1,1'-(oxybis(methylene))bis-",c1ccc(COCc2ccccc2)cc1,1,79.25013304804718,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Phosphoric acid, tris(trimethylsilyl) ester",C[Si](C)(C)OP(=O)(O[Si](C)(C)C)O[Si](C)(C)C,1,91.41132414702504,Inhalation,,,,,,,,,,,,
+"Butanenitrile, 4-(dichloromethylsilyl)-",C[Si](Cl)(Cl)CCCC#N,1,64.41692655151772,Oral,,,,,,,,,,,,
+"Succinimide, 2-methylene-N-(m-nitrophenyl)-",C=C1CC(=O)N(c2cccc([N+](=O)[O-])c2)C1=O,1,92.89663867799364,Inhalation,,,,,,,,,,,,
+2-Propenenitrile,C=CC#N,1,680.7693586937418,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propenamide, N,N'-methylenebis-",C=CC(=O)NCNC(=O)C=C,1,395.3666200681279,Inhalation,0,0,0,,,0,,1,0,0,0,0
+"Acrylic acid, 2-norbornyl ester",C=CC(=O)OC1CC2CCC1C2,1,29.376496519615323,Inhalation,,,,,,,,,,,,
+"Acrylic acid, ester with hydracrylonitrile",C=CC(=O)OCCC#N,1,695.0243175887969,Oral,0,0,0,,0,0,1,1,0,,0,0
+"2-Propenoic acid, 1,2-ethanediyl ester",C=CC(=O)OCCOC(=O)C=C,1,567.5446054085471,Oral,0,0,,0,1,1,1,1,1,,0,
+"2-Propenoic acid, 2-phenoxyethyl ester",C=CC(=O)OCCOc1ccccc1,1,37.0680721782576,Inhalation,0,0,,0,,0,0,,0,1,,1
+"2-Propenoic acid, oxydi-2,1-ethanediyl ester",C=CC(=O)OCCOCCOC(=O)C=C,1,535.7966575133418,Inhalation,0,0,1,,1,0,1,1,1,,0,0
+"1,3-Butadiene",C=CC=C,1,9.862794856312105,Oral,,,,,,,,,,,,
+"Hexa-1,3,5-triene, mixed isomers",C=CC=CC=C,1,381.9442708400464,Oral,,,,,,,,,,,,
+Acrylaldehyde,C=CC=O,1,1218.989598924867,Oral,0,0,0,0,0,0,0,1,0,0,0,0
+"Pyridine, 2-ethenyl-",C=Cc1ccccn1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Pyridine, 4-ethenyl-",C=Cc1ccncc1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Bicyclo(2.2.1)hept-2-ene, 5-ethenyl-",C=CC1CC2C=CC1C2,1,27.542287033381665,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Phenol, 2,6-bis(1,1-dimethylethyl)-4-nitro- (9CI)",CC(C)(C)c1cc([N+](=O)[O-])cc(C(C)(C)C)c1O,0,3872.576449216173,Oral,0,0,,,,0,,1,0,0,1,1
+"Benzoic acid, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(C(=O)O)cc1,1,254.6830252585042,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Piperidinebutanol, alpha-(4-(1,1-dimethylethyl)phenyl)-4-(hydroxydiphenylmethyl)-",CC(C)(C)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,1,94.40608762859236,Oral,0,0,0,,0,,,,0,,,
+"Phenol, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(O)cc1,1,50.93308710571955,Dermal,,,,,,,,0,,0,,
+"2-Furoic acid, 5-tert-butyl-, 2,2,2-trichloroethyl ester",CC(C)(C)c1ccc(C(=O)OCC(Cl)(Cl)Cl)o1,1,74.81695005111546,Inhalation,,,,,,,,,,,,
+"Sulfurous acid, 2-(4-(1,1-dimethylethyl)phenoxy)cyclohexyl 2-propynyl ester",C#CCOS(=O)OC1CCCCC1Oc1ccc(C(C)(C)C)cc1,1,236.59196974857588,Oral,,0,,,,,,1,0,0,,
+"Benzoic acid, 4-(3-(4-(1,1-dimethylethyl)phenoxy)-2-hydroxypropoxy)-",CC(C)(C)c1ccc(OCC(O)COc2ccc(C(=O)O)cc2)cc1,1,143.5489433353656,Oral,,,,,,,,,,,,
+"Benzenesulfonamide, N-(5-tert-butyl-1,3,4-thiadiazol-2-yl)-",CC(C)(C)c1nnc(NS(=O)(=O)c2ccccc2)s1,1,594.2921586155727,Oral,0,0,0,0,0,0,0,1,0,0,1,0
+Diisobutylene oxide,CC(C)(C)CC1(C)CO1,1,26.06153549998895,Dermal,,,,,,,,,,,,
+"2-Propanamine, 2-methyl-",CC(C)(C)N,1,937.5620069258802,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1,3-Benzenedimethanol, alpha(sup 1)-(((1,1-dimethylethyl)amino)methyl)-4-hydroxy-",CC(C)(C)NCC(O)c1ccc(O)c(CO)c1,1,362.2429984166988,Inhalation,,,,,,,,0,,0,,
+"2-Propanol, 1-(2-cyclopentylphenoxy)-3-((1,1-dimethylethyl)amino)-, (S)-",CC(C)(C)NCC(O)COc1ccccc1C1CCCC1,1,230.14418174085088,Dermal,,,,,,,,,,,,
+"Benzenecarboperoxoic acid, 1,1-dimethylethyl ester",CC(C)(C)OOC(=O)c1ccccc1,1,191.8668740670289,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propanethiol, 2-methyl-",CC(C)(C)S,1,19.054607179632477,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Oxirane, 2,2'-((1-methylethylidene)bis(4,1-phenyleneoxymethylene))bis-",CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1,1,30.97419299216581,Oral,0,0,0,1,0,0,,0,,,,0
+"2-Propenoic acid, 2,2-dimethyl-1,3-propanediyl ester",C=CC(=O)OCC(C)(C)COC(=O)C=C,1,31.55004623374628,Oral,,,,,,,,,,,,
+"1,3-Propanediol, 2,2-dimethyl-, dicarbamate",CC(C)(COC(N)=O)COC(N)=O,1,75.85775750291836,Dermal,,,,,,,,,,,,
+"Cyclohexanemethanamine, 4-amino-alpha,alpha,4-trimethyl-",CC1(N)CCC(C(C)(C)N)CC1,1,242.10290467361776,Inhalation,0,0,0,0,1,0,0,0,0,0,0,0
+"Benzeneethanamine, 4-chloro-alpha,alpha-dimethyl-",CC(C)(N)Cc1ccc(Cl)cc1,1,734.5138681571151,Dermal,,,,,,,,,,,,
+"3-Butyn-2-ol, 2-methyl-",C#CC(C)(C)O,1,43.151907682776525,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"4-Penten-2-yn-1-ol, 1,1-dimethyl- (7CI)",C=CC#CC(C)(C)O,1,183.65383433483456,Inhalation,,,,,,,,,,,,
+"Benzenemethanol, alpha,alpha-dimethyl-",CC(C)(O)c1ccccc1,1,104.71285480508996,Oral,0,0,,,0,0,0,0,0,0,,0
+"Cyclohexane",C1CCCCC1,0,5000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Water",O,0,90000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Ethanol",CCO,0,7060,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Glucose",C(C1C(C(C(C(O1)O)O)O)O)O,0,25800,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Sucrose",C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O,0,29700,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Glycerol",OCC(O)CO,0,12600,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Propylene glycol",CC(O)CO,0,20000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Isopropanol",CC(C)O,0,3600,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Acetic acid",CC(=O)O,0,3310,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Mannitol",OCC(C(C(C(CO)O)O)O)O,0,13500,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Ascorbic acid",O=C1OC(C(O)CO)C(O)C1O,0,11670,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Sorbitol",OCC(O)C(O)C(O)C(O)CO,0,15900,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Fructose",OCC(=O)C(O)C(O)C(O)CO,0,15000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Name,SMILES,Toxic,LD50,Route,NR-AhR,NR-AR,NR-AR-LBD,NR-Aromatase,NR-ER,NR-ER-LBD,NR-PPAR-gamma,SR-ARE,SR-ATAD5,SR-HSE,SR-MMP,SR-p53
+"Methane, tribromo-",BrC(Br)Br,1,220.2926463053456,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+Bromoethene (9CI),C=CBr,1,213.79620895022325,Oral,,,,,,,,,,,,
+"1,1'-Biphenyl, hexabromo-",Brc1ccc(-c2ccc(Br)c(Br)c2Br)c(Br)c1Br,1,29.174270140011675,Dermal,,,,,,,,,,,,
+"Isothiocyanic acid, p-bromophenyl ester",S=C=Nc1ccc(Br)cc1,1,535.7966575133418,Dermal,,,,,,,,,,,,
+"Benzene, bromo-",Brc1ccccc1,1,58.21032177708713,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2H-1,4-Benzodiazepin-2-one, 7-bromo-1,3-dihydro-5-(2-pyridinyl)-",O=C1CN=C(c2ccccn2)c2cc(Br)ccc2N1,1,162.181009735893,Oral,,,,,,,,,,,,
+"Methane, dibromo-",BrCBr,1,1610.64563517827,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Propanol, 2,3-dibromo-, phosphate (3:1)",O=P(OCC(Br)CBr)(OCC(Br)CBr)OCC(Br)CBr,1,690.239803840242,Inhalation,,0,0,,0,0,,,,,1,
+"2-Butene, 1,4-dibromo-",BrCC=CCBr,0,2851.0182675039096,Dermal,,,,,,,,,,,,
+"Ethane, 1,2-dibromo-",BrCCBr,1,1737.8008287493765,Dermal,0,0,0,0,0,,0,0,0,0,0,0
+"Piperazine, 1,4-bis(3-bromo-1-oxopropyl)-",O=C(CCBr)N1CCN(C(=O)CCBr)CC1,1,1618.080037643066,Dermal,,,,,,,,1,,0,,
+2-Propynyl ether,C#CCOCC#C,1,174.5822152920504,Dermal,,,,,,,,,,,,
+"Ether, bis(3,4-epoxybutyl)",C(CC1CO1)OCCC1CO1,1,147.91083881682073,Oral,,,,,,,,,,,,
+"Benzene, 1,1'-(oxybis(methylene))bis-",c1ccc(COCc2ccccc2)cc1,1,79.25013304804718,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Phosphoric acid, tris(trimethylsilyl) ester",C[Si](C)(C)OP(=O)(O[Si](C)(C)C)O[Si](C)(C)C,1,91.41132414702504,Inhalation,,,,,,,,,,,,
+"Butanenitrile, 4-(dichloromethylsilyl)-",C[Si](Cl)(Cl)CCCC#N,1,64.41692655151772,Oral,,,,,,,,,,,,
+"Succinimide, 2-methylene-N-(m-nitrophenyl)-",C=C1CC(=O)N(c2cccc([N+](=O)[O-])c2)C1=O,1,92.89663867799364,Inhalation,,,,,,,,,,,,
+2-Propenenitrile,C=CC#N,1,680.7693586937418,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propenamide, N,N'-methylenebis-",C=CC(=O)NCNC(=O)C=C,1,395.3666200681279,Inhalation,0,0,0,,,0,,1,0,0,0,0
+"Acrylic acid, 2-norbornyl ester",C=CC(=O)OC1CC2CCC1C2,1,29.376496519615323,Inhalation,,,,,,,,,,,,
+"Acrylic acid, ester with hydracrylonitrile",C=CC(=O)OCCC#N,1,695.0243175887969,Oral,0,0,0,,0,0,1,1,0,,0,0
+"2-Propenoic acid, 1,2-ethanediyl ester",C=CC(=O)OCCOC(=O)C=C,1,567.5446054085471,Oral,0,0,,0,1,1,1,1,1,,0,
+"2-Propenoic acid, 2-phenoxyethyl ester",C=CC(=O)OCCOc1ccccc1,1,37.0680721782576,Inhalation,0,0,,0,,0,0,,0,1,,1
+"2-Propenoic acid, oxydi-2,1-ethanediyl ester",C=CC(=O)OCCOCCOC(=O)C=C,1,535.7966575133418,Inhalation,0,0,1,,1,0,1,1,1,,0,0
+"1,3-Butadiene",C=CC=C,1,9.862794856312105,Oral,,,,,,,,,,,,
+"Hexa-1,3,5-triene, mixed isomers",C=CC=CC=C,1,381.9442708400464,Oral,,,,,,,,,,,,
+Acrylaldehyde,C=CC=O,1,1218.989598924867,Oral,0,0,0,0,0,0,0,1,0,0,0,0
+"Pyridine, 2-ethenyl-",C=Cc1ccccn1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Pyridine, 4-ethenyl-",C=Cc1ccncc1,1,1051.9618738232225,Dermal,,,,,,,,,,,,
+"Bicyclo(2.2.1)hept-2-ene, 5-ethenyl-",C=CC1CC2C=CC1C2,1,27.542287033381665,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"Phenol, 2,6-bis(1,1-dimethylethyl)-4-nitro- (9CI)",CC(C)(C)c1cc([N+](=O)[O-])cc(C(C)(C)C)c1O,0,3872.576449216173,Oral,0,0,,,,0,,1,0,0,1,1
+"Benzoic acid, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(C(=O)O)cc1,1,254.6830252585042,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"1-Piperidinebutanol, alpha-(4-(1,1-dimethylethyl)phenyl)-4-(hydroxydiphenylmethyl)-",CC(C)(C)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,1,94.40608762859236,Oral,0,0,0,,0,,,,0,,,
+"Phenol, 4-(1,1-dimethylethyl)-",CC(C)(C)c1ccc(O)cc1,1,50.93308710571955,Dermal,,,,,,,,0,,0,,
+"2-Furoic acid, 5-tert-butyl-, 2,2,2-trichloroethyl ester",CC(C)(C)c1ccc(C(=O)OCC(Cl)(Cl)Cl)o1,1,74.81695005111546,Inhalation,,,,,,,,,,,,
+"Sulfurous acid, 2-(4-(1,1-dimethylethyl)phenoxy)cyclohexyl 2-propynyl ester",C#CCOS(=O)OC1CCCCC1Oc1ccc(C(C)(C)C)cc1,1,236.59196974857588,Oral,,0,,,,,,1,0,0,,
+"Benzoic acid, 4-(3-(4-(1,1-dimethylethyl)phenoxy)-2-hydroxypropoxy)-",CC(C)(C)c1ccc(OCC(O)COc2ccc(C(=O)O)cc2)cc1,1,143.5489433353656,Oral,,,,,,,,,,,,
+"Benzenesulfonamide, N-(5-tert-butyl-1,3,4-thiadiazol-2-yl)-",CC(C)(C)c1nnc(NS(=O)(=O)c2ccccc2)s1,1,594.2921586155727,Oral,0,0,0,0,0,0,0,1,0,0,1,0
+Diisobutylene oxide,CC(C)(C)CC1(C)CO1,1,26.06153549998895,Dermal,,,,,,,,,,,,
+"2-Propanamine, 2-methyl-",CC(C)(C)N,1,937.5620069258802,Dermal,0,0,0,0,0,0,0,0,0,0,0,0
+"1,3-Benzenedimethanol, alpha(sup 1)-(((1,1-dimethylethyl)amino)methyl)-4-hydroxy-",CC(C)(C)NCC(O)c1ccc(O)c(CO)c1,1,362.2429984166988,Inhalation,,,,,,,,0,,0,,
+"2-Propanol, 1-(2-cyclopentylphenoxy)-3-((1,1-dimethylethyl)amino)-, (S)-",CC(C)(C)NCC(O)COc1ccccc1C1CCCC1,1,230.14418174085088,Dermal,,,,,,,,,,,,
+"Benzenecarboperoxoic acid, 1,1-dimethylethyl ester",CC(C)(C)OOC(=O)c1ccccc1,1,191.8668740670289,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"2-Propanethiol, 2-methyl-",CC(C)(C)S,1,19.054607179632477,Inhalation,0,0,0,0,0,0,0,0,0,0,0,0
+"Oxirane, 2,2'-((1-methylethylidene)bis(4,1-phenyleneoxymethylene))bis-",CC(C)(c1ccc(OCC2CO2)cc1)c1ccc(OCC2CO2)cc1,1,30.97419299216581,Oral,0,0,0,1,0,0,,0,,,,0
+"2-Propenoic acid, 2,2-dimethyl-1,3-propanediyl ester",C=CC(=O)OCC(C)(C)COC(=O)C=C,1,31.55004623374628,Oral,,,,,,,,,,,,
+"1,3-Propanediol, 2,2-dimethyl-, dicarbamate",CC(C)(COC(N)=O)COC(N)=O,1,75.85775750291836,Dermal,,,,,,,,,,,,
+"Cyclohexanemethanamine, 4-amino-alpha,alpha,4-trimethyl-",CC1(N)CCC(C(C)(C)N)CC1,1,242.10290467361776,Inhalation,0,0,0,0,1,0,0,0,0,0,0,0
+"Benzeneethanamine, 4-chloro-alpha,alpha-dimethyl-",CC(C)(N)Cc1ccc(Cl)cc1,1,734.5138681571151,Dermal,,,,,,,,,,,,
+"3-Butyn-2-ol, 2-methyl-",C#CC(C)(C)O,1,43.151907682776525,Dermal,0,0,0,0,0,0,0,0,0,0,,0
+"4-Penten-2-yn-1-ol, 1,1-dimethyl- (7CI)",C=CC#CC(C)(C)O,1,183.65383433483456,Inhalation,,,,,,,,,,,,
+"Benzenemethanol, alpha,alpha-dimethyl-",CC(C)(O)c1ccccc1,1,104.71285480508996,Oral,0,0,,,0,0,0,0,0,0,,0
+Cyclohexane,C1CCCCC1,0,5000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Water,O,0,90000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Ethanol,CCO,0,7060,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Glucose,C(C1C(C(C(C(O1)O)O)O)O)O,0,25800,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Sucrose,C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O,0,29700,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Glycerol,OCC(O)CO,0,12600,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Propylene glycol,CC(O)CO,0,20000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Isopropanol,CC(C)O,0,3600,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Acetic acid,CC(=O)O,0,3310,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Mannitol,OCC(C(C(C(CO)O)O)O)O,0,13500,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Ascorbic acid,O=C1OC(C(O)CO)C(O)C1O,0,11670,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Sorbitol,OCC(O)C(O)C(O)C(O)CO,0,15900,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+Fructose,OCC(=O)C(O)C(O)C(O)CO,0,15000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Sodium chloride",[Na+].[Cl-],0,3000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Lactic acid",CC(O)C(=O)O,0,3543,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Citric acid",OC(=O)CC(O)(CC(=O)O)C(=O)O,0,3000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Urea",NC(=O)N,0,8471,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Magnesium sulfate",[Mg+2].[O-]S(=O)(=O)[O-],0,5000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Potassium chloride",[K+].[Cl-],0,2600,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Sodium bicarbonate",C(=O)(O)[O-].[Na+],0,4220,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Calcium carbonate",C(=O)([O-])[O-].[Ca+2],0,6450,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Dextrose",C(C(C(C(C(C=O)O)O)O)O)O,0,25800,Oral,0,0,0,0,0,0,0,0,0,0,0,0
+"Lactose",C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O,0,10000,Oral,0,0,0,0,0,0,0,0,0,0,0,0
